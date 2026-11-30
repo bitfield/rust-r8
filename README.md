@@ -1,6 +1,12 @@
-# Emergency in space
+This is a Rust starter repo for the CPU emulator project in John Arundel's [_Welcome to the Machine_](https://bitfieldconsulting.com/books/welcome-machine).
 
-![Gophers floating in space](img/space-gophers.webp)
+[![Welcome to the Machine cover image](img/cover.jpg)](https://bitfieldconsulting.com/books/welcome-machine)
+
+You can read the first chapter of the book online here:
+
+* [Emergency in space: emulating a CPU](https://bitfieldconsulting.com/posts/emergency-space)
+
+# Emergency in space
 
 Eleven hours and sixteen minutes ago, our scientists lost contact with the Trailblazer 1 probe en route to Proxima Centauri. Since then we've been trying without success to re-establish contact with the spacecraft's onboard computer. If we can't rectify the problem, we may be faced with a total loss of the vehicle and mission.
 
@@ -32,6 +38,3 @@ The `Cpu` struct and its test are already implemented in the [`src/lib.rs`](src/
 
 **GOAL:** Run the test with `cargo test`, and make sure it passes.
 
-That's a great start! For the next challenge, read the tutorial:
-
-* [Welcome to the machine: emulating a CPU](https://bitfieldconsulting.com/posts/welcome-to-machine)
