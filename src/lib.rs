@@ -1,6 +1,9 @@
+/// Represents the state of the CPU.
 #[derive(Debug)]
 pub struct Cpu {
+    /// Contents of the computer's memory.
     pub mem: [usize; 65536],
+    /// Program counter.
     pub pc: usize,
 }
 
@@ -14,6 +17,7 @@ impl Default for Cpu {
 }
 
 impl Cpu {
+    /// Fetches and executes the next instruction from memory.
     pub fn step(&mut self) {
         // Over to you to implement `step`!
     }
